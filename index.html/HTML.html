@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speech Compression System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Speech Compression System</h1>
+        <p>Upload a speech audio file (WAV or MP3) to compress it using a simple downsampling technique via Web Audio API. Note: This is a basic demo; real compression algorithms (e.g., MP3, AAC) require external libraries like lamejs for full encoding.</p>
+        
+        <input type="file" id="audioFile" accept="audio/*">
+        <button id="compressBtn">Compress Audio</button>
+        
+        <div class="info">
+            <p id="originalSize">Original Size: N/A</p>
+            <p id="compressedSize">Compressed Size: N/A</p>
+        </div>
+        
+        <h3>Original Audio:</h3>
+        <audio id="originalAudio" controls></audio>
+        
+        <h3>Compressed Audio:</h3>
+        <audio id="compressedAudio" controls></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
